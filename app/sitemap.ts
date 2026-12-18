@@ -17,6 +17,7 @@ const MAIN_PATHS = [
   "/data-sources",
   "/disclaimer",
   "/support",
+  "/bellora/privacy",
   "/reports",
   "/funds",
   "/stocks",
