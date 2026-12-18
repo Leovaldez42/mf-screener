@@ -30,7 +30,7 @@ export default function BelloraPrivacyPage() {
         <h2 className="text-base font-medium text-foreground">What we keep</h2>
         <p className="mt-2">
           When you continue with Google, we receive the email address and the account id Google gives us. When you
-          submit the application, we store your answers and the time you sent them. Until you submit, a draft can stay
+          submit the application, we store your answers, one photo, and the time you sent them. Until you submit, a draft can stay
           on this phone. Signing out clears that draft.
         </p>
       </section>
@@ -38,7 +38,7 @@ export default function BelloraPrivacyPage() {
       <section>
         <h2 className="text-base font-medium text-foreground">What we do not keep</h2>
         <p className="mt-2">
-          We do not ask for a phone number, a photo, or a selfie in this version. We do not take payment. We do not ask
+          We do not ask for a phone number or a selfie in this version. We do not take payment. We do not ask
           about caste or community. Your city is whatever you type in the application. We do not collect a precise
           location.
         </p>
@@ -51,7 +51,8 @@ export default function BelloraPrivacyPage() {
           of birth to keep Bellora for adults. Each question says whether the answer is for a future profile, for
           matching, or only for the team. Your surname, and your income if you share it, stay with the team. They are
           not shown to other members, and income is not a match score and not a reason to turn you away. A past
-          marriage and having children are not firm no’s.
+          marriage and having children are not firm no’s. The photo is kept for the team, to filter fakes. It is not
+          shown to other members while Bellora is waitlisting.
         </p>
       </section>
 
@@ -59,7 +60,8 @@ export default function BelloraPrivacyPage() {
         <h2 className="text-base font-medium text-foreground">Who can see it</h2>
         <p className="mt-2">
           Google handles sign-in and stores the application in Firebase, in Mumbai. The team that reads applications
-          can see what you submitted. Other members cannot see your application while Bellora is waitlisting.
+          can see what you submitted, including the photo. Other members cannot see your application or your photo
+          while Bellora is waitlisting.
           Introductions, chat, and profiles for other people are not open.
         </p>
       </section>
@@ -76,8 +78,8 @@ export default function BelloraPrivacyPage() {
         <h2 className="text-base font-medium text-foreground">Your choices</h2>
         <p className="mt-2">
           You can leave an answer blank when the question says it is optional. You can sign out, which clears the copy
-          on this phone. Delete account, in Settings, removes the application we stored and the Google sign-in for
-          Bellora. Sending the application again overwrites the one we already have.
+          on this phone. Delete account, in Settings, removes the application we stored, the photo, and the Google
+          sign-in for Bellora. Sending the application again overwrites the one we already have and replaces the photo.
         </p>
       </section>
 
@@ -90,7 +92,7 @@ export default function BelloraPrivacyPage() {
         </p>
       </section>
 
-      <p className="text-faint">17 December 2026. These words describe the app as it works today.</p>
+      <p className="text-faint">18 December 2026. These words describe the app as it works today.</p>
     </article>
   );
 }
