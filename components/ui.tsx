@@ -435,6 +435,9 @@ export function Shell({
               <Link className="hover:text-foreground" href="/support">
                 Buy me a chai
               </Link>
+              <Link className="hover:text-foreground" href="/bellora/privacy">
+                Bellora privacy
+              </Link>
               <a
                 className="hover:text-foreground"
                 href="https://github.com/Leovaldez42/mf-screener"
