@@ -38,7 +38,7 @@ export default function BelloraPrivacyPage() {
       <section>
         <h2 className="text-base font-medium text-foreground">What we do not keep</h2>
         <p className="mt-2">
-          We do not ask for a phone number or a selfie in this version. We do not take payment. We do not ask
+          We do not ask for a phone number in this version. There is no liveness check. We do not take payment. We do not ask
           about caste or community. Your city is whatever you type in the application. We do not collect a precise
           location.
         </p>
@@ -51,7 +51,8 @@ export default function BelloraPrivacyPage() {
           of birth to keep Bellora for adults. Each question says whether the answer is for a future profile, for
           matching, or only for the team. Your surname, and your income if you share it, stay with the team. They are
           not shown to other members, and income is not a match score and not a reason to turn you away. A past
-          marriage and having children are not firm no’s. The photo is kept for the team, to filter fakes. It is not
+          marriage and having children are not firm no’s. The photo is taken with the front camera and kept for the
+          team, to filter fakes. It is not
           shown to other members while Bellora is waitlisting.
         </p>
       </section>
