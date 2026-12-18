@@ -441,6 +441,9 @@ export function Shell({
               <Link className="hover:text-foreground" href="/bellora/delete-account">
                 Bellora delete account
               </Link>
+              <Link className="hover:text-foreground" href="/bellora/child-safety">
+                Child safety
+              </Link>
               <a
                 className="hover:text-foreground"
                 href="https://github.com/Leovaldez42/mf-screener"
